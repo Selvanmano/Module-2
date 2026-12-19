@@ -22,19 +22,25 @@ print(result)
 ## 🧾 Program
 
 ```python
-a = 16
-result = bin(a)
-print(result)
+def result(a, b):
+    mod = a % b
+    print("The modulo of", a, "and", b, "is:", mod)
+
+num1 = int(input("Enter the first number: "))
+num2 = int(input("Enter the second number: "))
+result(num1, num2)
 
 ```
 
 ## Output
 
-```text
-0b10000
+```
+Enter the first number: 10
+Enter the second number: 3
+The modulo of 10 and 3 is: 1
 
 ```
 
 ## Result
 
-Thus, the Python program to convert the number **16** into its binary representation using the built-in `bin()` function has been executed successfully, and the output `0b10000` was obtained.
+Thus, the Python program to define a function that accepts two integer values and calculates their **modulo** using the `%` operator has been executed successfully, and the output was obtained.
